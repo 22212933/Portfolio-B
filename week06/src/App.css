@@ -90,3 +90,35 @@ nav a:hover { color: #fff; }
   .product-list   { grid-template-columns: 1fr; padding: 1rem; }
   .site-header { padding: 1rem; }
 }
+/* Product Statistics */
+
+.product-stats {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+.stat {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 32px;
+    font-weight: 600;
+    color: #a51c30;
+}
+
+.stat-label {
+    display: block;
+    margin-top: 8px;
+    color: #666;
+}
+
+.app h2 {
+    margin: 20px 30px 0;
+}
